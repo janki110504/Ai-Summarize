@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>AI Text Summarizer</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+<h1 class="title">AI TEXT SUMMARIZER</h1>
+
+<p class="subtitle">Smart AI powered text compression tool</p>
+
+<textarea id="inputText" placeholder="Paste your paragraph here..."></textarea>
+
+<button onclick="summarize()" class="generateBtn">
+⚡ Generate AI Summary
+</button>
+
+<div class="outputSection">
+
+<h2>Summary</h2>
+
+<div id="summaryBox"></div>
+
+<button onclick="copySummary()" class="copyBtn">Copy Summary</button>
+
+<h2>Keywords</h2>
+
+<div id="keywords"></div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

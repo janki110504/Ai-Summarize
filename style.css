@@ -1,0 +1,223 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    height: 100vh;
+
+    font-family: Poppins;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: black;
+
+    color: white;
+
+    overflow: hidden;
+
+}
+
+/* animated background */
+
+.background {
+
+    position: absolute;
+
+    width: 100%;
+
+    height: 100%;
+
+    background: radial-gradient(circle at 20% 20%, #1e3c72, #000);
+
+    animation: moveBg 10s infinite alternate;
+
+}
+
+@keyframes moveBg {
+
+    0% {
+        transform: scale(1);
+    }
+
+    100% {
+        transform: scale(1.2);
+    }
+
+}
+
+/* main card */
+
+.container {
+
+    position: relative;
+
+    width: 750px;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    backdrop-filter: blur(18px);
+
+    padding: 40px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 0 40px rgba(0, 255, 255, 0.3);
+
+    text-align: center;
+
+}
+
+/* title */
+
+.title {
+
+    font-family: Orbitron;
+
+    font-size: 32px;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 10px;
+
+    color: #00f7ff;
+
+}
+
+/* subtitle */
+
+.subtitle {
+
+    font-size: 14px;
+
+    opacity: 0.8;
+
+    margin-bottom: 25px;
+
+}
+
+/* textarea */
+
+textarea {
+
+    width: 100%;
+
+    height: 140px;
+
+    border-radius: 10px;
+
+    border: none;
+
+    padding: 15px;
+
+    font-size: 14px;
+
+    resize: none;
+
+    margin-bottom: 20px;
+
+}
+
+/* generate button */
+
+.generateBtn {
+
+    background: linear-gradient(45deg, #00f7ff, #00c6ff);
+
+    border: none;
+
+    padding: 14px 30px;
+
+    border-radius: 30px;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    color: black;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+
+}
+
+.generateBtn:hover {
+
+    transform: scale(1.07);
+
+    box-shadow: 0 0 20px #00f7ff;
+
+}
+
+/* output section */
+
+.outputSection {
+
+    margin-top: 30px;
+
+    text-align: left;
+
+}
+
+/* summary box */
+
+#summaryBox {
+
+    background: rgba(255, 255, 255, 0.1);
+
+    padding: 15px;
+
+    border-radius: 10px;
+
+    margin-bottom: 10px;
+
+    line-height: 1.6;
+
+}
+
+/* keywords */
+
+#keywords {
+
+    background: rgba(255, 255, 255, 0.1);
+
+    padding: 12px;
+
+    border-radius: 10px;
+
+    margin-top: 10px;
+
+}
+
+/* copy button */
+
+.copyBtn {
+
+    margin-top: 10px;
+
+    background: #00e676;
+
+    border: none;
+
+    padding: 10px 20px;
+
+    border-radius: 25px;
+
+    cursor: pointer;
+
+    font-weight: 500;
+
+}
+
+.copyBtn:hover {
+
+    background: #00c853;
+
+}
